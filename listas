@@ -1,0 +1,31 @@
+"""
+estructura de datos que nos permite almacenar gran cantidad de valores en python nos permiten guardar diferentes tipos de valores
+se puede expandir dinamicamente eñadiendo nuevos alementos sintaxis:
+nombre_lista = [elem1,elemen2,...]
+"""
+lista = ["soraya",5,-9,False, "lopez"]
+lista2 = [5,8,1,0,6]
+print (lista)
+print(lista[0:3]) #en el primer indice = incluir y el segundo excluir 
+print(lista[2:]) #a partir del dosindice indicado muestrame todo
+
+lista.append("soraya1") #agrega un elementgo al final de la lista 
+print(lista)
+lista.insert(2,"carlos") #agregar elementos a la lista pero en el inicio
+print(lista)
+lista.extend(["sandra",7]) #agregar varios valores a la lista
+print(lista)
+lista2.sort() #ordenala lista ascendente
+print(lista2)
+lista2.reverse () #ordena la lista en desendente
+print(lista2)
+lista.remove("carlos")
+print(lista)
+#formas de interar un arreglo (for)
+for l in lista:
+print(l)
+##formas de interar un arreglo (while)
+i = 0
+while i < len(lista):
+    print(lista[i])
+    i+=1
